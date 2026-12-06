@@ -30,7 +30,7 @@ jobs:
         run: |
           mkdir -p _site
           cp privacy.html terms.html _site/
-          printf '%s\n' 'legal.adsplusprof.me' > _site/CNAME
+          printf '%s\\n' 'policy.adsplusprof.me' > _site/CNAME
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
