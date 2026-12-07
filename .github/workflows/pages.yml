@@ -6,6 +6,7 @@ on:
     paths:
       - "privacy.html"
       - "terms.html"
+      - "assets/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -28,9 +29,10 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Prepare site
         run: |
-          mkdir -p _site
+          mkdir -p _site/assets
           cp privacy.html terms.html _site/
-          printf '%s\\n' 'policy.adsplusprof.me' > _site/CNAME
+          cp assets/adsplus-logo.svg _site/assets/
+          printf '%s\n' 'policy.adsplusprof.me' > _site/CNAME
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
