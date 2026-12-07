@@ -1,18 +1,21 @@
-# Ads+ Legal Documents
+# Ads+ Legal Center
 
-This repository contains the draft legal pages for Ads+.
+This repository contains the Ads+ Privacy Policy and Terms & Conditions pages.
 
-- [Privacy Policy](https://legal.adsplusprof.me/privacy.html)
-- [Terms & Conditions](https://legal.adsplusprof.me/terms.html)
+- Privacy Policy: https://policy.adsplusprof.me/privacy.html
+- Terms & Conditions: https://policy.adsplusprof.me/terms.html
 
-**Status:** Drafts for technical, operational and Indian legal review. They are not approved for publication and must not be treated as final legal advice.
+**Current status:** Pre-launch technical drafts. Both pages are intentionally marked no-index and must not be treated as final legal notices or binding terms until the legal operator, adult contracting authority, grievance officer, provider locations, retention schedule, age assurance, consent/withdrawal, account deletion, advertiser payment/refund terms and Indian legal review are completed.
 
 ## Deployment
 
-GitHub Actions publishes the two HTML files to GitHub Pages. The Pages artifact includes a `CNAME` file for `legal.adsplusprof.me`.
+GitHub Actions publishes the two HTML pages and the Ads+ logo asset to GitHub Pages. The workflow writes policy.adsplusprof.me as the Pages CNAME.
 
 Before public launch:
-1. Verify every data flow, provider, retention period, payment workflow and product claim against production.
-2. Resolve all bracketed placeholders and obtain qualified Indian legal review.
-3. Confirm GitHub Pages is configured to use **GitHub Actions**.
-4. Configure the `legal` DNS record at the domain registrar to point to GitHub Pages and verify HTTPS.
+1. Confirm the legal contracting operator and its authority to contract.
+2. Verify all production data flows, vendors, regions, logs and retention settings.
+3. Implement and test age assurance, consent/withdrawal, privacy requests and account deletion.
+4. Appoint and publish the Grievance Officer and monitored contact details.
+5. Finalise advertiser checkout, refunds, reward and payout terms.
+6. Obtain review by an India-qualified privacy/technology lawyer.
+7. Remove no-index and the draft warning only after the above gates are complete.
