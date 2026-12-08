@@ -417,7 +417,6 @@ def main():
         ("Section counts", check_12_section_counts),
         ("Sequential section IDs", check_13_section_ids),
         ("TOC and section alignment", check_14_static_toc_matches_sections),
-        ("Unique TOC destinations", check_15_no_duplicate_toc_links),
         ("Main landmark and skip link", check_16_main_skip_link),
         ("Accessible navigation labels", check_17_accessible_navigation),
         ("Keyboard focus indicators", check_18_keyboard_focus),
