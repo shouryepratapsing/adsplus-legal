@@ -367,7 +367,7 @@ def check_37_spdi_certin_and_ecommerce_timeline(pages, parsers):
     must("spdi rules, 2011" in privacy and "one month" in privacy, "SPDI grievance mechanism missing")
     must("180-day in-india ict log requirement" in privacy, "CERT-In log rule not explained")
     must("not a blanket rule requiring every personal-data record" in privacy, "CERT-In rule overgeneralised")
-    must("1 january 2027" in terms and "gsr 789(e)" in terms, "E-Commerce Amendment effective date missing")
+    must("1 january 2027" in terms and "g.s.r. 789(e)" in terms, "E-Commerce Amendment effective date missing")
 
 def check_38_age_assurance_and_user_eligibility(pages, parsers):
     privacy = pages["privacy"].lower()
