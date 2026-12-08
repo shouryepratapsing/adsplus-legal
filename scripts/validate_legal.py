@@ -373,7 +373,7 @@ def check_38_age_assurance_and_user_eligibility(pages, parsers):
     privacy = pages["privacy"].lower()
     terms = pages["terms"].lower()
     must("intended only for people aged 18 or older" in terms, "Terms age eligibility missing")
-    must("no working date-of-birth or age-verification control" in terms or "no date-of-birth field" in privacy,
+    must("date-of-birth field" in privacy and "does not establish a working age-verification control" in privacy,
          "age-assurance implementation status missing")
     must("must implement and test an age-assurance gate" in terms, "age-assurance launch control missing")
 
@@ -389,9 +389,9 @@ def check_39_platform_ads_and_campaign_billing(pages, parsers):
 def check_40_rewards_payments_and_2027_ecommerce(pages, parsers):
     terms = pages["terms"].lower()
     for value in ("65%", "5,000 milliseconds", "client-reported", "30-day availability date",
-                  "₹20", "manual/admin processing", "not a live earnings guarantee"):
+                  "₹20", "manual/admin processing", "does not guarantee that a publisher will receive a particular amount"):
         must(value.lower() in terms, "publisher reward/payout disclosure missing: " + value)
-    must("no advertiser payment gateway" in terms and "must not collect advertiser payments" in terms,
+    must("did not establish a live advertiser payment gateway" in terms and "must not collect advertiser payments" in terms,
          "advertiser payment/refund blocker missing")
     must("refund" in terms and "expected processing period" in terms, "checkout refund disclosure gate missing")
     for value in ("national consumer helpline", "lowest price during the 30 days", "same font size",
@@ -402,8 +402,8 @@ def check_40_rewards_payments_and_2027_ecommerce(pages, parsers):
 def main():
     pages, parsers = load()
     checks = [
-        ("Privacy HTML tag nesting", check_01_html_nesting),
-        ("Terms HTML tag nesting", check_01_html_nesting),
+        ("Privacy HTML tag nesting", lambda pages, parsers: must(not parsers["privacy"].errors, "privacy: " + "; ".join(parsers["privacy"].errors))),
+        ("Terms HTML tag nesting", lambda pages, parsers: must(not parsers["terms"].errors, "terms: " + "; ".join(parsers["terms"].errors))),
         ("HTML document skeleton", check_02_document_skeleton),
         ("UTF-8 text integrity", check_03_utf8_content),
         ("Unique HTML IDs", check_04_unique_ids),
