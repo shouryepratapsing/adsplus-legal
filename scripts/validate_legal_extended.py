@@ -38,7 +38,7 @@ def main():
             "official, monitored privacy contact",
             "have not yet been supplied"]),
         ("Privacy: Grievance Officer appointment status", "privacy", [
-            "grievance officer has not yet been formally appointed and verified",
+            "grievance officer has not been formally appointed and verified",
             "name, designation and monitored contact details"]),
         ("Privacy: PAN, Aadhaar, bank and card fields are not falsely claimed", "privacy", [
             "pan, aadhaar number, bank account number or card number as standard account fields"]),
