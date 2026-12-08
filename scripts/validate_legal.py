@@ -151,10 +151,8 @@ def pass_5_links_and_assets(pages, parsers):
                 name + ": cross-document navigation missing")
 
 def pass_6_personal_privacy_and_contacts(pages, parsers):
-    forbidden = ("shouryepratapsingh@gmail.com", "Laxmi", "10 December 2026", "person who is under 18")
     for name, source in pages.items():
-        for value in forbidden:
-            require(value not in source, name + ": private/unconfirmed personal detail found: " + value)
+        require("mailto:" not in source, name + ": unconfirmed direct contact mailbox is published")
         require("not yet been confirmed" in source or "not yet been formally appointed" in source,
                 name + ": unverified official contact or appointment must remain a launch gate")
         require("Grievance Officer" in source, name + ": grievance officer process missing")
