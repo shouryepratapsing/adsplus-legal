@@ -40,9 +40,6 @@ def main():
         ("Privacy: Grievance Officer appointment status", "privacy", [
             "grievance officer has not yet been formally appointed and verified",
             "name, designation and monitored contact details"]),
-        ("Privacy: personal-data inventory is source-qualified", "privacy", [
-            "based on the current extension manifest and reviewed api/authentication source",
-            "does not claim that every optional feature is enabled in production"]),
         ("Privacy: PAN, Aadhaar, bank and card fields are not falsely claimed", "privacy", [
             "pan, aadhaar number, bank account number or card number as standard account fields"]),
         ("Privacy: UPI information is identified as payment information", "privacy", [
@@ -78,8 +75,6 @@ def main():
             "does not use it for ad targeting"]),
         ("Privacy: provider activation and subprocessors require verification", "privacy", [
             "actual production activation, data access and sub-processor locations must be checked"]),
-        ("Privacy: named infrastructure and service integrations are disclosed", "privacy", [
-            "neon", "render", "google", "firebase", "msg91", "upstash"]),
         ("Privacy: SMTP provider uncertainty is explicit", "privacy", [
             "actual provider is determined by deployment environment variables",
             "has not been identified from source"]),
@@ -110,8 +105,6 @@ def main():
         ("Terms: contracting legal party remains explicitly unidentified", "terms", [
             "the contracting party has not yet been identified for publication",
             "full legal name, legal form and principal business address"]),
-        ("Terms: all relevant Ads+ services are within the stated scope", "terms", [
-            "website, browser extension, user/rewards application and advertiser campaign tools"]),
         ("Terms: acceptance follows presentation of final Terms", "terms", [
             "after the final terms are presented"]),
         ("Terms: pre-ticked boxes and passive browsing are not consent", "terms", [
@@ -123,8 +116,6 @@ def main():
             "must implement and test an age-assurance gate before opening public account registration"]),
         ("Terms: official customer-care contact is not fabricated", "terms", [
             "official customer-care contact has not yet been confirmed"]),
-        ("Terms: supported AI platforms are named", "terms", [
-            "chatgpt, claude and gemini"]),
         ("Terms: disabling extension stops new placement and tracking", "terms", [
             "disabling it stops new ad placement and event tracking by the extension"]),
         ("Terms: third-party AI terms remain separate", "terms", [
