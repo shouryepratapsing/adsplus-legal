@@ -8,6 +8,7 @@ on:
       - "terms.html"
       - "assets/**"
       - ".github/workflows/pages.yml"
+      - "scripts/**"
   workflow_dispatch:
 
 permissions:
@@ -25,6 +26,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Run ten-pass legal page QA
+        run: python3 scripts/validate_legal.py
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Prepare site
