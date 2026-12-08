@@ -184,7 +184,7 @@ def pass_8_legal_timeline_and_citations(pages, parsers):
 
 def pass_9_product_terms_accuracy(pages, parsers):
     source = pages["terms.html"].lower()
-    for value in ("65%", "5,000 milliseconds", "30 days", "₹20", "manual/admin processing",
+    for value in ("65%", "5,000 milliseconds", "30-day", "₹20", "manual/admin processing",
                   "separate cpc charge was not found", "client-reported"):
         require(value in source, "product terms missing or inconsistent: " + value)
     require("not a live earnings guarantee" in source, "reward guarantee disclaimer missing")
