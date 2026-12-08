@@ -7,7 +7,7 @@ This repository contains the Ads+ Privacy Policy and Terms & Conditions pages.
 
 **Current status (8 December 2026):** Both pages are pre-launch technical drafts, intentionally marked `noindex,nofollow`. They are not final legal notices or binding terms. Do not enable public registration, live campaign delivery or advertiser payments until the contracting operator and its authority, official contact details, Grievance Officer, production data flows and vendor locations, retention/deletion schedule, consent/withdrawal, age assurance, campaign billing and refunds, payout process and Indian legal review are complete.
 
-The drafts do not publish the founder's personal age or date of birth. The legal contracting operator's identity and required business contact details are separate disclosures that must be decided and verified before launch; no unverified individual is named as Grievance Officer.
+The legal contracting operator's identity and required business contact details are separate disclosures that must be decided and verified before launch; no unverified individual is named as Grievance Officer.
 
 ## Audit and deployment
 
